@@ -1,9 +1,13 @@
 
 # Listes des commandes
-		
+* Toutes les commandes d'authentification devront être faites en privé comme ceci : /msg EvaServ commande option 
+>`exemple : /msg EvaServ auth Zartek monsupermotdepasse`
+
+* Les autres commandes pourront être tapées en public en mettant un ! devant la commande voulue exemple !help ou en privé avec /msg EvaServ commande 
+> `exemple : /msg EvaServ help`	
 
 ## auth
-### Syntaxe
+### syntaxe
 
 
 `[Pseudonyme] <Mot-De-Passe>`
@@ -23,7 +27,7 @@
 
 ### Description
 
-`Permet de voir l'auteur de %s..`
+`Permet de voir l'auteur de EvaServ.`
 
 ***
 
@@ -34,14 +38,14 @@
 
 `Aucune`
 
-### Description
+### description
 
-`Permet de vous déauthentifier sur %s.`
+`Permet de vous déauthentifier sur EvaServ`
 
 ***
 
 
-## seen
+## Seen
 ### Syntaxe
 
 
@@ -62,7 +66,7 @@
 
 ### Description
 
-`Permet de voir la liste des commandes de %s.`
+`Permet de voir la liste des commandes de EvaServ`
 
 ***
 
@@ -379,7 +383,7 @@ dict lappend cmdhelp cmd 	clearmodes	[list 																					\
 
 ### Description
 
-`Permet de s'inviter sur %s.`
+`Permet de s'inviter sur EvaServ`
 
 ***
 
@@ -834,7 +838,7 @@ dict lappend cmdhelp cmd 	clearmodes	[list 																					\
 
 ### Description
 
-`Permet de faire joindre %s sur un salon.`
+`Permet de faire joindre EvaServ sur un salon.`
 
 ***
 
@@ -886,7 +890,7 @@ dict lappend cmdhelp cmd 	clearmodes	[list 																					\
 
 ### Description
 
-`Permet de faire partir %s d'un salon.`
+`Permet de faire partir EvaServ d'un salon.`
 
 ***
 
@@ -925,7 +929,7 @@ dict lappend cmdhelp cmd 	clearmodes	[list 																					\
 
 ### Description
 
-`Permet de voir les informations de %s.`
+`Permet de voir les informations de EvaServ`
 
 ***
 
@@ -1003,7 +1007,7 @@ dict lappend cmdhelp cmd 	clearmodes	[list 																					\
 
 ### Description
 
-`Permet d'ajouter un accès sur %s.`
+`Permet d'ajouter un accès sur EvaServ`
 
 ***
 
@@ -1120,7 +1124,7 @@ dict lappend cmdhelp cmd 	clearmodes	[list 																					\
 
 ### Description
 
-`Permet de changer le salon de log de %s.`
+`Permet de changer le salon de log de EvaServ`
 
 ***
 
@@ -1159,7 +1163,7 @@ dict lappend cmdhelp cmd 	clearmodes	[list 																					\
 
 ### Description
 
-`Permet de supprimer un accès de %s.`
+`Permet de supprimer un accès de EvaServ`
 
 ***
 
@@ -1263,7 +1267,7 @@ dict lappend cmdhelp cmd 	clearmodes	[list 																					\
 
 ### Description
 
-`Permet d'arrêter %s.`
+`Permet d'arrêter EvaServ`
 
 ***
 
@@ -1289,7 +1293,7 @@ dict lappend cmdhelp cmd 	clearmodes	[list 																					\
 
 ### Description
 
-`Permet de modifier un accès de %s.`
+`Permet de modifier un accès de EvaServ`
 
 ***
 
@@ -1315,7 +1319,7 @@ dict lappend cmdhelp cmd 	clearmodes	[list 																					\
 
 ### Description
 
-`Permet de redémarrer %s.`
+`Permet de redémarrer EvaServ`
 
 ***
 
