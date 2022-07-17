@@ -1,6 +1,6 @@
 
 # Listes des commandes
-* Les information entre des crochets [...] sont facultatif et veux entre <> sont obligatoire, il doivent etre taper sans les rochets
+* Les information entre des crochets [...] sont facultatif et ceux entre <> sont obligatoire, il doivent etre taper sans les crochets
 * Toutes les commandes d'authentification devront être faites en privé comme ceci : /msg EvaServ <commande> [option]
 >`Exemple : /msg EvaServ auth Zartek monsupermotdepasse`
 
