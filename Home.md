@@ -1,10 +1,13 @@
 
 # Listes des commandes
-* Toutes les commandes d'authentification devront être faites en privé comme ceci : /msg EvaServ commande option 
->`exemple : /msg EvaServ auth Zartek monsupermotdepasse`
+* Les information entre des crochets [...] sont facultatif et veux entre <> sont obligatoire, il doivent etre taper sans les rochets
+* Toutes les commandes d'authentification devront être faites en privé comme ceci : /msg EvaServ <commande> [option]
+>`Exemple : /msg EvaServ auth Zartek monsupermotdepasse`
 
-* Les autres commandes pourront être tapées en public en mettant un ! devant la commande voulue exemple !help ou en privé avec /msg EvaServ commande 
-> `exemple : /msg EvaServ help`	
+* Les autres commandes pourront être tapées en public en mettant un ! devant la commande voulue par exemple !help ou en privé avec /msg EvaServ <commande>
+> `Exemple :`
+> `Privé: /msg EvaServ help`	
+> `Salon: !help`	
 
 ## auth
 ### syntaxe
